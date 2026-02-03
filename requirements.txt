@@ -1,0 +1,2 @@
+# privacy-audit-cli has no external dependencies
+# Requires Python 3.6 or higher (uses only standard library modules)
